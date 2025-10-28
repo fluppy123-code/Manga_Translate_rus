@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Manga Translate</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+  <h1>Перевод манги онлайн</h1>
+  <p>Загрузи страницу манги, выбери язык, и получи переведённую версию.</p>
+
+  <input type="file" id="imageInput" accept="image/*">
+  
+  <div id="options">
+    <label>Перевести на:</label>
+    <select id="languageSelect">
+      <option value="ru">Русский</option>
+      <option value="en">Английский</option>
+      <option value="es">Испанский</option>
+      <option value="fr">Французский</option>
+    </select>
+    <select id="fontSelect">
+      <option value="Arial">Arial</option>
+      <option value="Comic Sans MS">Comic Sans MS</option>
+      <option value="Impact">Impact</option>
+    </select>
+  </div>
+
+  <button id="processBtn">Распознать и перевести</button>
+  <p id="status"></p>
+
+  <canvas id="canvas"></canvas>
+  <button id="download">Скачать результат</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
